@@ -31,7 +31,7 @@ Clean up the database and determine the best approach for handling null values, 
 
 
 ## Demo
-*video link*
+[Linkedin Video](https://lnkd.in/p/efwYEZ_E)
 
 
 ## Repository structure
