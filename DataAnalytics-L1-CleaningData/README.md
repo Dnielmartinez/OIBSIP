@@ -7,6 +7,7 @@ Clean up the database and determine the best approach for handling null values, 
 
 ## Dataset
 - **Source:** [Cafe Sales - Dirty Data for Cleaning Training (Kaggle)](https://www.kaggle.com/datasets/ahmedmohamed2003/cafe-sales-dirty-data-for-cleaning-training)
+
 | Metric | Value |
 | :--- | :---: |
 | **Row Count** | 10,000 |
