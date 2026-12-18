@@ -30,7 +30,7 @@ Handling missing data, performing RFM analysis, and using machine learning for c
 9. Business Insights & Recommendations: Summarize actionable findings and propose targeted marketing strategies for each segment.
 
 ## Demo
-*video link*
+https://lnkd.in/p/emn-sUXB
 
 ## Repository structure
 ```
